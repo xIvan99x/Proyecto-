@@ -1,0 +1,41 @@
+{
+    "recursos": [
+        {
+            "id": 1,
+            "nombre": "Quir\u00f3fano 1",
+            "tipo": "Sala",
+            "atributos": {
+                "horario": "08:00-18:00",
+                "capacidad": "2",
+                "equipamiento": "Mesa quir\u00fargica, monitor card\u00edaco"
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "Sala de Consulta A",
+            "tipo": "Sala",
+            "atributos": {
+                "horario": "09:00-17:00",
+                "capacidad": "5",
+                "equipamiento": "Camilla, escritorio, computadora"
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "Equipo Rayos X",
+            "tipo": "Equipo",
+            "atributos": {
+                "horario": "08:00-16:00"
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "Dr. P\u00e9rez (Cirujano)",
+            "tipo": "Personal",
+            "atributos": {
+                "especialidad": "Cirug\u00eda general"
+            }
+        }
+    ],
+    "eventos": []
+}
