@@ -125,7 +125,7 @@ class PlanificadorGUI:
         spin_min_fin.grid(row=3, column=2)
 
         tk.Label(ventana, text="Recursos:").grid(row=4, column=0)
-        listbox_recursos = tk.Listbox(ventana, selectmode=tk.MULTIPLE, height=6, width=40)
+        listbox_recursos = tk.Listbox(ventana, selectmode=tk.MULTIPLE, height=9, width=40)
         listbox_recursos.grid(row=4, column=1, columnspan=2)
         for r in self.recursos:
             listbox_recursos.insert(tk.END, f"{r.id} - {r.nombre}")

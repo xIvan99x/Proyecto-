@@ -35,6 +35,46 @@
             "atributos": {
                 "especialidad": "Cirug\u00eda general"
             }
+        },
+        {
+            "id": 5,
+            "nombre": "Anestesi\u00f3logo",
+            "tipo": "Personal",
+            "atributos": {
+                "especialidad": "Anestesia"
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "Enfermero de Quir\u00f3fano",
+            "tipo": "Personal",
+            "atributos": {
+                "especialidad": "Asistencia quir\u00fargica"
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "T\u00e9cnico de Radiolog\u00eda",
+            "tipo": "Personal",
+            "atributos": {
+                "especialidad": "Radiolog\u00eda"
+            }
+        },
+        {
+            "id": 8,
+            "nombre": "Consola Da Vinci",
+            "tipo": "Equipo",
+            "atributos": {
+                "horario": "08:00-18:00"
+            }
+        },
+        {
+            "id": 9,
+            "nombre": "Ventilador Mec\u00e1nico",
+            "tipo": "Equipo",
+            "atributos": {
+                "horario": "00:00-23:59"
+            }
         }
     ],
     "eventos": []
